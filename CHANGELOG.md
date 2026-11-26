@@ -8,7 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### 变更
-- `data/context` 的 `eassy/` 四份草稿迁入工作论文仓 `docs/essay`（spec/blueprint.md、spec/contract.md、intent/index.md、impl/catalog.md）
+- `docs/specification` 非本体信息（配置目录、命名、路径解析、环境变量、字段结构、验证规则、模板、示例、文档地图）分解至 `docs/handbook`；spec 保留本体（四层框架、术语表、组件定义与关系、类型系统、Volume 状态机）。发布：handbook v0.1.0、specification v0.0.5
+- `data/context` 的 `eassy/ 四份草稿迁入工作论文仓 `docs/essay`（spec/blueprint.md、spec/contract.md、intent/index.md、impl/catalog.md）
 
 - 实验室子模块改名：`examples/default` → `examples/quanttide-data-lab`（仓 quanttide-laboratory-of-data-engineering → quanttide-data-lab）
 
