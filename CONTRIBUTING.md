@@ -50,7 +50,7 @@ git submodule update --init --recursive
 
 | 根路径 | 用途 | 例子 |
 |--------|------|------|
-| `apps/{name}` | 可部署应用 | `apps/qtdata` |
+| `apps/{name}` | 可部署应用 | `apps/qtcloud-data` |
 | `data/{name}` | 数据仓库 | `data/journal` |
 | `docs/{name}` | 文档仓库 | `docs/tutorial` |
 | `examples/{name}` | 实验室项目 | `examples/quanttide-data-lab` |
@@ -60,7 +60,7 @@ git submodule update --init --recursive
 
 ```bash
 # 更新单个子模块到最新
-git submodule update --remote apps/qtdata
+git submodule update --remote apps/qtcloud-data
 
 # 更新所有子模块
 git submodule update --remote
